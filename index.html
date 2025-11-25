@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Sara & Ammar — What Are We?</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  body {
+    margin:0;
+    padding:0;
+    background: linear-gradient(135deg, #0d0d0d, #1e1e1e);
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    overflow-x: hidden;
+  }
+  /* HERO */
+  .hero {
+    text-align: center;
+    padding: 80px 20px 40px;
+    animation: fadeIn 1.5s ease-out;
+  }
+  h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-shadow: 0 0 20px rgba(255, 0, 128, 0.6);
+  }
+  h2 {
+    font-size: 1.2rem;
+    color: #ff7fba;
+    margin-bottom: 30px;
+  }
+  h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+  }
+  .big-message {
+    font-size: 1.4rem;
+    margin: 30px auto 50px;
+    max-width: 700px;
+    line-height: 2rem;
+    color: #f7c7e6;
+    animation: fadeIn 2.5s ease-out;
+  }
+
+  /* CARDS */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1100px;
+    margin: auto;
+  }
+  .card {
+    background: rgba(255, 255, 255, 0.07);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 0, 128, 0.2);
+    transition: 0.3s ease;
+    backdrop-filter: blur(10px);
+    cursor: pointer;
+    animation: slideUp 1s ease-out both;
+  }
+  .card:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 0 30px rgba(255, 0, 128, 0.35);
+  }
+  .card h3 {
+    font-size: 1.5rem;
+    color: #ff97d2;
+    margin-bottom: 15px;
+  }
+  .card p {
+    font-size: 1rem;
+    line-height: 1.6rem;
+    color: #e6e6e6;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 50px;
+    padding-bottom: 40px;
+    font-size: 0.9rem;
+    color: #888;
+  }
+
+  /* OTHER PAGES */
+  .view { display:none; }
+  .view.active { display:block; }
+  textarea {
+    width:100%;
+    min-height:100px;
+    padding:12px;
+    border-radius:8px;
+    border:0;
+    background:#2a2a2a;
+    color:#fff;
+    font-size:14px;
+    resize:vertical;
+    margin-bottom:14px;
+  }
+  button {
+    background:#ff62b4;
+    color:#111;
+    padding:12px 18px;
+    border:0;
+    border-radius:10px;
+    font-weight:600;
+    cursor:pointer;
+    font-size:15px;
+  }
+  .final-box {
+    background:#1c1c1c;
+    padding:22px;
+    border-radius:12px;
+    margin-top:20px;
+    line-height:1.6;
+  }
+  .back {
+    margin-top:10px;
+    cursor:pointer;
+    color:#ccc;
+    text-decoration:underline;
+    font-size:14px;
+  }
+
+  /* Animations */
+  @keyframes fadeIn {
+    from {opacity:0; transform:translateY(20px);}
+    to {opacity:1; transform:translateY(0);}
+  }
+  @keyframes slideUp {
+    from {opacity:0; transform:translateY(40px);}
+    to {opacity:1; transform:translateY(0);}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- HOME PAGE -->
+<div id="home" class="view active">
+  <div class="hero">
+    <h1>Response to your question</h1>
+    <h3>WHAT ARE WE, ROUQUINE ?</h3>
+    <p class="big-message">
+      I want you to understand something clearly:<br><br>
+      <strong>What we are depends entirely on you.</strong>
+    </p>
+  </div>
+
+  <div class="cards">
+    <div class="card" data-go="dating">
+      <h3>If you make me happy…</h3>
+      <p>Then we can date. We can build something healthy, soft, real. Something where I feel valued and not confused.</p>
+    </div>
+    <div class="card" data-go="situ">
+      <h3>If you keep lying and ghosting…</h3>
+      <p>Then this becomes a situationship. Because hiding things about your ex-wife, disappearing, and keeping me in the dark makes me feel like I’m not important to you.</p>
+    </div>
+    <div class="card" data-go="break">
+      <h3>If you keep treating me badly…</h3>
+      <p>Then it turns into a breakup. Because I won’t stay somewhere that makes me feel worthless, confused, or doubting myself every day.</p>
+    </div>
+  </div>
+
+  <footer>
+    The future of us is in your hands. Not because I depend on you, but because your actions decide what this becomes. sbart bzaf 3la lrelation t3na w vraiment hadi rh tkoun akher step iya explaining how i feel about us
+  </footer>
+</div>
+
+<!-- DATING PAGE -->
+<div id="dating" class="view">
+  <div class="back" data-back>← Back</div>
+  <h2 style="color:#ff62b4">Dating</h2>
+  <textarea id="d1" placeholder="Wesh lhaja li lazm ndirha bah tkhalik sa3id m3aya habatk sah thki m3aya honestly?" required></textarea>
+  <textarea id="d2" placeholder="Wesh t3lmti mn lmashakl li fotna bihom ?" required></textarea>
+  <button onclick="submitForm('dating')">Submit</button>
+</div>
+
+<!-- SITUATIONSHIP PAGE -->
+<div id="situ" class="view">
+  <div class="back" data-back>← Back</div>
+  <h2 style="color:#ff62b4">Situationship</h2>
+  <textarea id="s1" placeholder="w3lah tekdb 3liya ?" required></textarea>
+  <textarea id="s2" placeholder="w3lah konti ignoring my messages ?" required></textarea>
+  <textarea id="s3" placeholder="kayn haja hab te3lmni baha 9bal we break up ?" required></textarea>
+  <button onclick="submitForm('situ')">Submit</button>
+</div>
+
+<!-- BREAKUP PAGE -->
+<div id="break" class="view">
+  <div class="back" data-back>← Back</div>
+  <h2 style="color:#ff62b4">Breakup</h2>
+  <textarea id="b1" placeholder="Why do you feel this?" required></textarea>
+  <textarea id="b2" placeholder="wesh kan lazm ndir haja better to save us ?" required></textarea>
+  <button onclick="submitForm('break')">Submit</button>
+</div>
+
+<!-- FINAL PAGE -->
+<div id="final" class="view">
+  <h2 style="color:#ff62b4">Message</h2>
+  <div class="final-box" id="finalText"></div>
+</div>
+
+</div>
+
+<script>
+const FORMSPREE_URL = 'https://formspree.io/f/meowpolv';
+
+// Navigation
+document.querySelectorAll('[data-go]').forEach(card=>{
+  card.onclick = ()=>{ show(card.dataset.go); };
+});
+document.querySelectorAll('[data-back]').forEach(b=>{
+  b.onclick = ()=> show('home');
+});
+function show(id){
+  document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+
+// Final messages
+const finals = {
+  dating:`bichou, wselti llpoint w reponditi 3la aktr question habit n3rfou, jsp w3lah marakch mhasesni bli rak thebni. manich hasa bli rani emotionally safe with you. i am easy to love manich talba haja s3iba menk ghir appreciation and care. thank you for everything and i will send you a messge as soon as i read what you wrote because this message that you reading is automatic response, hehehe haja okhra zad. lazm tmedli rayk f site web ada hahaha`,
+  situ:`bichou, wselti llpoint w reponditi 3la aktr question habit n3rfou. thank you for at least responsing on the messges that gonna give me a final closure and i will send you a messge as soon as i read what you wrote because this message that you reading is automatic response, hehehe haja okhra zad. lazm tmedli rayk f site web ada !`,
+  break:`bichou, repondiitili haka 3la aktr question habit n3rfha, just a3rf bli mahma sra binatna rh tg3d dima 3ziz 3liya as the person who 7al liya 3iniya f dnya hadii w 3lmni gdah nhaja. i will take your responses as someone who cares about me and about whats the best for me. thank you for everything and i will send you a messge as soon as i read what you wrote, because this message that you reading is automatic response, hehehe haja okhra zad. lazm tmedli rayk f site web ada !`
+};
+
+// Collect responses and send to Formspree
+async function submitForm(type){
+  let data={};
+  if(type==='dating'){ data={q1:d1.value.trim(),q2:d2.value.trim()}; }
+  else if(type==='situ'){ data={q1:s1.value.trim(),q2:s2.value.trim(),q3:s3.value.trim()}; }
+  else { data={q1:b1.value.trim(),q2:b2.value.trim()}; }
+
+  // Disable button temporarily
+  const btn = document.activeElement;
+  if(btn) btn.disabled = true;
+
+  try {
+    const res = await fetch(FORMSPREE_URL,{
+      method:'POST',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body: JSON.stringify({selection:type, ...data, sentAt: new Date().toISOString()})
+    });
+
+    if(res.ok){
+      finalText.textContent = finals[type];
+      show('final');
+    } else {
+      alert('Error sending response. Please try again later.');
+    }
+  } catch(e){
+    console.error(e);
+    alert('Network error. Please try again later.');
+  } finally{
+    if(btn) btn.disabled = false;
+  }
+}
+</script>
+</body>
+</html>
